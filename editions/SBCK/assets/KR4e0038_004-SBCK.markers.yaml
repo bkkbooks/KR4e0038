@@ -1147,6 +1147,7 @@ markers:
   - {type: line-break, offset: 3585, content: '', id: KR4e0038_SBCK_004-12a01}
   - {type: indent, offset: 3585, content: 　　　, id: KR4e0038_SBCK_004-bkkind82}
   - {type: punctuation, offset: 3588, content: (, id: KR4e0038_SBCK_004-bkkpn1}
+  - {type: voice, offset: 3588, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 3594, content: ), id: KR4e0038_SBCK_004-bkkpn2}
   - {type: 'kr:newline', offset: 3594, content: '
 
@@ -1188,6 +1189,7 @@ markers:
   - {type: line-break, offset: 3729, content: '', id: KR4e0038_SBCK_004-12a10}
   - {type: indent, offset: 3729, content: 　　　, id: KR4e0038_SBCK_004-bkkind85}
   - {type: punctuation, offset: 3736, content: (, id: KR4e0038_SBCK_004-bkkpn3}
+  - {type: voice, offset: 3736, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 3738, content: ), id: KR4e0038_SBCK_004-bkkpn4}
   - {type: 'kr:newline', offset: 3738, content: '
 
@@ -1401,6 +1403,7 @@ markers:
   - {type: line-break, offset: 4431, content: '', id: KR4e0038_SBCK_004-14a11}
   - {type: indent, offset: 4431, content: 　　　, id: KR4e0038_SBCK_004-bkkind100}
   - {type: punctuation, offset: 4442, content: (, id: KR4e0038_SBCK_004-bkkpn5}
+  - {type: voice, offset: 4442, length: 7, name: note, id: n3}
   - {type: punctuation, offset: 4449, content: ), id: KR4e0038_SBCK_004-bkkpn6}
   - {type: 'kr:newline', offset: 4449, content: '
 
@@ -1501,6 +1504,7 @@ markers:
       ', id: KR4e0038_SBCK_004-bkkkrnewl345}
   - {type: line-break, offset: 4768, content: '', id: KR4e0038_SBCK_004-15a10}
   - {type: punctuation, offset: 4768, content: (, id: KR4e0038_SBCK_004-bkkpn7}
+  - {type: voice, offset: 4768, length: 11, name: note, id: n4}
   - {type: punctuation, offset: 4779, content: ), id: KR4e0038_SBCK_004-bkkpn8}
   - {type: 'kr:newline', offset: 4779, content: '
 
@@ -1659,4 +1663,4 @@ markers:
 
       ', id: KR4e0038_SBCK_004-bkkkrnewl382}
   back: []
-hash: sha256:070dfaf4f60434d0735301f71a9c2c7f3b0390ea7ea774bd9f3bdb6b0d350198
+hash: sha256:df4e91db42bc41434395bc711226f809565d9e16bb7043dea7308ddc44321856
